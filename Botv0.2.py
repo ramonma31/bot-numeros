@@ -188,7 +188,7 @@ CARREGANDO...
 
 ## MÉTODOS DE REQUISIÇÃO PARA API ##
     def sondar_resultado(self):
-        self.roulette_current = 'https://blaze.com/api/roulette_games/current'
+        self.roulette_current = 'https://blaze.bet.br/api/singleplayer-originals/originals/roulette_games/recent/1'
         response = requests.get(self.roulette_current)
         self.resposta = json.loads(response.content)
 
